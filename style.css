@@ -1,7 +1,7 @@
 :root{--bg:#fff;--ink:#1f1f1f;--muted:#5f6368;--line:#e3e3e3;--soft:#f6f8fc;--pill:#cfe3f8;--accent:#0b6b4f;--shade:#d5d5d5}
 @media(prefers-color-scheme:dark){:root{--bg:#131314;--ink:#e6e6e6;--muted:#a5a9ad;--line:#333537;--soft:#1e1f20;--pill:#1f4a3b;--accent:#6fd3ae;--shade:#333537}}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:"Google Sans",Roboto,system-ui,-apple-system,"Segoe UI",sans-serif;padding-bottom:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,sans-serif;line-height:1.4;padding-bottom:90px}
 a{color:inherit;text-decoration:none}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
@@ -107,7 +107,6 @@ section,.major,.beat>div,.src,.ohead h2,.lead,.box{min-width:0}
  nav a{flex-direction:row}
  #bar{bottom:56px}
 }
-.tag{font-size:12px}
 .src .logo{width:1.375rem;height:1.375rem}
 .row{display:flex;flex-wrap:wrap-reverse}
 .row>div{flex:1 1 12rem;min-width:0}
@@ -117,3 +116,12 @@ header.loose{position:static}
 @media(min-width:800px) and (min-height:501px){
  nav{justify-content:center;gap:90px}
 }
+/* one text scale, all in rem so it follows the reader's text size */
+.tag,.meta,.note,nav a,.beat small,.outlet small{font-size:.875rem}
+.src,.hint,.foot,.outlet .n{font-size:.9375rem}
+.sum,.box,.seg button,.tabs button,.fbtn{font-size:1rem}
+.row h3,.mini h4,.major h3{font-size:1.0625rem;line-height:1.35}
+h2{font-size:1.25rem}
+.lead h3{font-size:1.375rem}
+.lead .sum{font-size:1.0625rem}
+.emo{font-size:1.4rem}
