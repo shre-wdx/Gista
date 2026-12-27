@@ -100,7 +100,7 @@ section,.major,.beat>div,.src,.ohead h2,.lead,.box{min-width:0}
 .tabs button{flex:none;max-width:60vw;overflow:hidden;text-overflow:ellipsis}
 .home>section{min-width:0}
 @media(min-width:800px){.home{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}}
-@media(max-height:500px){
+@media(max-height:500px) and (min-width:600px){
  header{position:static}
  body{padding-bottom:60px}
  nav{padding:4px 0}
@@ -113,3 +113,7 @@ section,.major,.beat>div,.src,.ohead h2,.lead,.box{min-width:0}
 .row>div{flex:1 1 12rem;min-width:0}
 .row .photo{flex:none;align-self:flex-end}
 header.loose{position:static}
+/* wide screens: keep the three buttons together in the middle */
+@media(min-width:800px) and (min-height:501px){
+ nav{justify-content:center;gap:90px}
+}
