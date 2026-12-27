@@ -5,6 +5,9 @@ Read this before changing anything. Edit the existing code; don't rebuild it.
 ## What Gista is
 A phone-friendly website gathering University of Ibadan campus news, linking to the original stories. No original reporting. The test: will students use it and come back?
 
+## Hosting
+Live at https://shre-wdx.github.io/Gista/ (GitHub Pages, `main` branch, root). A push updates it in a few minutes. Bump `CACHE` in `sw.js` when files change. https://gista1.netlify.app is an old copy; don't use it.
+
 ## Working with the owner
 A beginner at coding. Use plain, short, step-by-step instructions, one step at a time, and say whether each is done on phone or laptop. Be direct about weak ideas.
 
@@ -38,8 +41,8 @@ service cloud.firestore {
 | Step | Task | Status |
 |---|---|---|
 | 1 | Open the site on the laptop | Done (earlier version) |
-| 2 | Put online with Netlify | Next, not confirmed |
-| 3 | Add contact details | To do |
+| 2 | Put online | Done (GitHub Pages) |
+| 3 | Add contact details | Next |
 | 4 | Write summaries | To do |
 | 5 | Connect Google Sheet | To do |
 | 6 | Google login (Firebase) | To do |
@@ -47,7 +50,7 @@ service cloud.firestore {
 | 8 | Share, after confirming the name and asking outlets | To do |
 
 ## Known gaps
-Not tested on a real phone, with Google login, a real sheet or Clarity; story photos not seen loading. Law Press has no logo or website. Story levels and keywords are guesses.
+Seen working on the owner's phone and laptop. Not tested with Google login, a real sheet or Clarity. Law Press has no logo or website. Story levels and keywords are guesses.
 
 ## Later
 - Automatic collection: UIMSA Press has an RSS feed (https://uimsapress.org/feed/); Indy Press likely needs scraping. A scheduled GitHub Action would write a stories file the site reads, so no redeploy is needed. Keep the owner's summaries.
