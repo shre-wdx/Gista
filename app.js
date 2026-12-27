@@ -15,7 +15,7 @@ const remember = () => { try { sessionStorage.setItem("gista_view", JSON.stringi
 if ($("q")) $("q").value = query;
 
 const svg = p => `<svg viewBox="0 0 24 24">${p}</svg>`;
-const HEART = svg('<path d="M12 21s-7.5-4.6-9.5-9.2C1.100 8.6 3.2 5 6.8 5c2.1 0 3.600 1.200 5.200 3 1.600-1.800 3.100-3 5.2-3 3.600 0 5.700 3.600 4.3 6.8C19.500 16.4 12 21 12 21z"/>');
+const HEART = svg('<path transform="translate(0 -1.3)" d="M12 21s-7.5-4.6-9.5-9.2C1.100 8.6 3.2 5 6.8 5c2.1 0 3.600 1.200 5.200 3 1.600-1.800 3.100-3 5.2-3 3.600 0 5.700 3.600 4.3 6.8C19.500 16.4 12 21 12 21z"/>');
 const BOOKMARK = svg('<path d="M6 3h12v18l-6-4-6 4z"/>');
 const SHARE = svg('<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/>');
 const BULB = svg('<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.500c.7.7 1 1.500 1 2.500h6c0-1 .3-1.800 1-2.500A6 6 0 0 0 12 3z"/>');
