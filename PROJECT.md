@@ -42,8 +42,8 @@ service cloud.firestore {
 |---|---|---|
 | 1 | Open the site on the laptop | Done (earlier version) |
 | 2 | Put online | Done (GitHub Pages) |
-| 3 | Add contact details | Next |
-| 4 | Write summaries | To do |
+| 3 | Add contact details | Done |
+| 4 | Write summaries | Next |
 | 5 | Connect Google Sheet | To do |
 | 6 | Google login (Firebase) | To do |
 | 7 | Clarity tracking | To do |

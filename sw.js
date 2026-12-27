@@ -1,5 +1,5 @@
 /* Offline support. The newest files are always tried first; the saved copy is only for a bad connection. */
-const CACHE = "gista-v5";
+const CACHE = "gista-v6";
 const FILES = ["index.html","beats.html","saved.html","account.html","contact.html","privacy.html","style.css","config.js","stories.js","app.js","account.js","icon-192.png","manifest.webmanifest"];
 self.addEventListener("install", e => { self.skipWaiting(); e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, { cache: "reload" }))))); });
 self.addEventListener("activate", e => e.waitUntil(clients.claim()));

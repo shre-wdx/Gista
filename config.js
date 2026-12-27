@@ -4,8 +4,8 @@
 window.GISTA = {
   sheetCsvUrl: "",   // Google Sheet > File > Share > Publish to web > CSV
   signupUrl: "https://forms.gle/Qbb37dHHVaRdrGmT7",
-  whatsapp: "",      // country code first, no + or spaces, e.g. "234..."
-  email: "",
+  whatsapp: "2349046911016", // country code first, no + or spaces, e.g. "234..."
+  email: "temioludare05@gmail.com",
   clarityId: "",     // Microsoft Clarity project ID (visit tracking)
   firebase: { apiKey: "", authDomain: "", projectId: "", appId: "" },  // Google login
 
