@@ -112,10 +112,6 @@ section,.major,.beat>div,.src,.ohead h2,.lead,.box{min-width:0}
 .row>div{flex:1 1 12rem;min-width:0}
 .row .photo{flex:none;align-self:flex-end}
 header.loose{position:static}
-/* wide screens: keep the three buttons together in the middle */
-@media(min-width:800px) and (min-height:501px){
- nav{justify-content:center;gap:90px}
-}
 /* one text scale, all in rem so it follows the reader's text size */
 .tag,.meta,.note,nav a,.beat small,.outlet small{font-size:.875rem}
 .src,.hint,.foot,.outlet .n{font-size:.9375rem}
