@@ -1,4 +1,4 @@
-# Project notes (updated 27 December 2026)
+# Project notes (updated 1 January 2027)
 
 Read this before changing anything. Edit the existing code; don't rebuild it.
 
@@ -48,6 +48,9 @@ service cloud.firestore {
 | 6 | Google login (Firebase) | To do |
 | 7 | Clarity tracking | To do |
 | 8 | Share, after confirming the name and asking outlets | To do |
+
+## Next step
+Contact details are in `config.js` and on the live site; the owner has not yet confirmed that the WhatsApp and Email buttons work. The owner asked about hiding them in a `.env` file: not possible on a static site. Offered a separate Gmail/spare number or a Google Form instead; no choice made yet. Then step 4: the owner writes the summaries.
 
 ## Known gaps
 Seen working on the owner's phone and laptop. Not tested with Google login, a real sheet or Clarity. Law Press has no logo or website. Story levels and keywords are guesses.
